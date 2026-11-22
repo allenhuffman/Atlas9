@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21",
+  "generated": "2026-11-22",
   "source": "Atlas9 Data — Number Locations",
   "count": 55,
   "phones": [
@@ -572,8 +572,8 @@
     },
     {
       "number": "710-009",
-      "confirmed": false,
-      "description": "RESEARCH NEEDED",
+      "confirmed": true,
+      "description": "FACADE Field Lab wall phone #",
       "foundIn": "Atlas9 Storage",
       "foundOn": "sign on Polybius arcade machine",
       "foundNotes": "\"For a good time call\"",

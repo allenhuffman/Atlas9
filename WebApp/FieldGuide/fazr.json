@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21",
+  "generated": "2026-11-22",
   "source": "Atlas9 Data — FAZR",
   "count": 49,
   "fazr": [
@@ -17,7 +17,7 @@
       "spoiler": false,
       "description": "computer on desk",
       "count": 1,
-      "photo": null
+      "photo": "photos/FilmStorage-computer-fazr.jpg"
     },
     {
       "room": "Power Supply",
@@ -25,7 +25,7 @@
       "spoiler": false,
       "description": "computer on desk",
       "count": 3,
-      "photo": null
+      "photo": "photos/PowerSupply-computer-fazr.jpg"
     },
     {
       "room": "Prototyzer",
@@ -33,7 +33,7 @@
       "spoiler": false,
       "description": "computer on desk",
       "count": 1,
-      "photo": null
+      "photo": "photos/Prototyzer-computer-fazr.jpg"
     },
     {
       "room": "Theater Manager’s Office",
@@ -41,7 +41,7 @@
       "spoiler": false,
       "description": "computer on desk",
       "count": 1,
-      "photo": null
+      "photo": "photos/TheaterManagersOffice-computer-fazr.jpg"
     },
     {
       "room": "Lobby Arcade",
@@ -57,7 +57,7 @@
       "spoiler": false,
       "description": "joystick cup",
       "count": 1,
-      "photo": null
+      "photo": "photos/Theater-joystickcup-fazr.jpg"
     },
     {
       "room": "Theater",
@@ -65,7 +65,7 @@
       "spoiler": false,
       "description": "four button cup",
       "count": 1,
-      "photo": null
+      "photo": "photos/Theater-fourbuttoncup-fazr.jpg"
     },
     {
       "room": "Theater",
@@ -73,7 +73,7 @@
       "spoiler": false,
       "description": "paddle cups",
       "count": 2,
-      "photo": null
+      "photo": "photos/Theater-paddlecups-fazr.jpg"
     },
     {
       "room": "Projection Room",
@@ -105,7 +105,7 @@
       "spoiler": false,
       "description": "NODE computers in the back",
       "count": 4,
-      "photo": null
+      "photo": "photos/FACADEFieldLab-node-fazr.jpg"
     },
     {
       "room": "Grayscale Swords",
@@ -161,7 +161,7 @@
       "spoiler": false,
       "description": "on the Power Supply",
       "count": 1,
-      "photo": null
+      "photo": "photos/PowerSupply-fazr.jpg"
     },
     {
       "room": "Prototyzer",
@@ -185,7 +185,7 @@
       "spoiler": false,
       "description": "on LITE (Linguistic Information Translation Engine)",
       "count": 4,
-      "photo": null
+      "photo": "photos/StarBot-lite-fazr.jpg"
     },
     {
       "room": "Theater Manager’s Office",
@@ -193,7 +193,7 @@
       "spoiler": true,
       "description": "hidden behind filing cabinet",
       "count": 1,
-      "photo": null
+      "photo": "photos/TheaterManagersOffice-hidden-fazr.jpg"
     },
     {
       "room": "Victor’s Study",
@@ -225,7 +225,7 @@
       "spoiler": false,
       "description": "on the wall",
       "count": 1,
-      "photo": null
+      "photo": "photos/CrystalCave-fazr.jpg"
     },
     {
       "room": "Lobby",
@@ -233,7 +233,7 @@
       "spoiler": false,
       "description": "Portal 1 — entrance to Sapphire Stroll",
       "count": 1,
-      "photo": null
+      "photo": "photos/Portal1-fazr.jpg"
     },
     {
       "room": "Scavengers/School Desks",
@@ -257,7 +257,7 @@
       "spoiler": false,
       "description": "Portal 4 — Fun Zone (party room)",
       "count": 1,
-      "photo": null
+      "photo": "photos/Portal4-fazr.jpg"
     },
     {
       "room": "Scavengers",

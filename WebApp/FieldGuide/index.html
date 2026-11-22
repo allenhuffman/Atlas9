@@ -219,7 +219,7 @@
 <div id="sheetWrap"><div id="sheet"></div></div>
 <footer>Researcher mode lists every room and person to check off as you visit them — phones, numbers, and FAZR points stay hidden until you find and report them. Dossier mode is the full reference (spoilers): rooms, people, phones, and phone numbers with their details, plus FAZR points and the timeline. Data from the Atlas9 Data spreadsheet (fan-made, not affiliated with Atlas9). Rooms: * = official exhibit name from atlas9.com/featured-artists. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
 <script>
-const APP_VERSION = '1.17.27';
+const APP_VERSION = '1.17.31';
 /* Physical keyboard: desktop browsers have a fine pointer (mouse/trackpad);
    phones and tablets have a coarse pointer (touch) and no keyboard. The hunt
    input stays readonly on touch devices so the on-screen keyboard never pops
@@ -448,6 +448,10 @@ const WELCOME_KEY = 'a9-welcomed';
    in the header opens this list, newest first. Notes stay terse and never
    name anything hidden — no hidden FAZR, hidden door, or hidden room. */
 const WHATS_NEW = {
+  '1.17.31': ['Added photos to FAZR points.', 'Corrected a phone number detail.'],
+  '1.17.30': ['Added a photo to a FAZR point.'],
+  '1.17.29': ['Added photos to FAZR points and numbers.'],
+  '1.17.28': ['Added photos to FAZR points and updated telephone details.'],
   '1.17.27': ['Added photos to FAZR points and telephones.'],
   '1.17.26': ['New from Allen\'s visit: an INTERFAZE in Scavengers/Battle Drums, Field Stations in FACADE Field Lab (microphone) and the Lobby (camera, 4 stations), the Battle Drums FAZR is 3 stations and the Spire seats are 8. The Scavengers/TV Den phone is red, not white.'],
   '1.17.25': ['The Sapphire Jazz Club has an INTERFAZE now — next to the Auditorium 4 entrance.'],
@@ -478,7 +482,7 @@ const WHATS_NEW = {
   '1.17.0': ['Researcher and Dossier share the same category lists; Researcher shows only what you found.'],
   '1.16.0': ['Researcher reworked as Log a Find.', 'Room descriptions split into a public description and a spoiler-only detail.']
 };
-const RELEASE_VERSIONS = ['1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
+const RELEASE_VERSIONS = ['1.17.31', '1.17.30', '1.17.29', '1.17.28', '1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
 function releaseNotesHTML() {
   let html = '';
   for (const v of RELEASE_VERSIONS) {

@@ -8,6 +8,23 @@ Dates are the day each version went live. Versions before 1.9.3 predate this
 repository — the app's earlier history lives in the V0 prototype snapshot
 (`FieldGuide-V0/`, version 1.8.18).
 
+## [1.17.31] - 2026-11-22
+
+- Added photos to FAZR points.
+- Corrected a phone number detail.
+
+## [1.17.30] - 2026-11-22
+
+- Added a photo to a FAZR point.
+
+## [1.17.29] - 2026-11-22
+
+- Added photos to FAZR points and numbers.
+
+## [1.17.28] - 2026-11-22
+
+- Added photos to FAZR points and updated telephone details.
+
 ## [1.17.27] - 2026-11-21
 
 - Added photos to FAZR points and telephones.
