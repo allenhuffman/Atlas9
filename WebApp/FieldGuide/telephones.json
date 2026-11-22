@@ -38,7 +38,7 @@
     {
       "name": "Scavengers/TV Den",
       "level": 1,
-      "description": "white slim desk phone",
+      "description": "red desk phone",
       "number": "55-1955",
       "confirmed": false,
       "photo": "photos/ScavengersDen-phone.jpg"
@@ -78,7 +78,7 @@
     {
       "name": "Projection Room",
       "level": 2,
-      "description": "red desk phone",
+      "description": "beige desk phone",
       "number": "314-212",
       "confirmed": true,
       "photo": "photos/ProjectionRoom-phone.jpg"

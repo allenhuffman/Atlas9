@@ -8,6 +8,14 @@ Dates are the day each version went live. Versions before 1.9.3 predate this
 repository — the app's earlier history lives in the V0 prototype snapshot
 (`FieldGuide-V0/`, version 1.8.18).
 
+## [1.17.27] - 2026-11-21
+
+- Added photos to FAZR points and telephones.
+
+## [1.17.26] - 2026-11-21
+
+- New from Allen's visit: an INTERFAZE in Scavengers/Battle Drums, Field Stations in FACADE Field Lab (microphone) and the Lobby (camera, 4 stations), the Battle Drums FAZR is 3 stations and the Spire seats are 8. The Scavengers/TV Den phone is red, not white.
+
 ## [1.17.25] - 2026-11-20
 
 - The Sapphire Jazz Club has an INTERFAZE now — next to the Auditorium 4 entrance. That makes 5 INTERFAZE terminals.
