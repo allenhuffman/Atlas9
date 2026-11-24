@@ -184,13 +184,22 @@
 <footer>Routes use public connections only — no hidden doors — unless Spoilers are on. Some rooms and routes only appear with Spoilers on. Crawls are left out unless you turn them on in Config. Data from the Atlas9 Data spreadsheet, same rooms file as the Unofficial Atlas9 Field Guide (fan-made, not affiliated with Atlas9). <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
 <div id="sheetWrap"><div id="sheet"></div></div>
 <script>
-const APP_VERSION = '1.4.25';
+const APP_VERSION = '1.4.28';
 /* Release notes (v1.3.1): one short list per version, newest first in
    About's Release Notes section. The What's new sheet shows only the
    current version's list. Keep each note to one plain sentence — and
    never name a hidden room or route in a note a spoilers-off user
    could read. */
 const WHATS_NEW = {
+  '1.4.28': [
+    'Room listings updated.',
+  ],
+  '1.4.27': [
+    'Field Station added to the FAZR list — the FACADE Field Lab and Lobby stations are now routable.',
+  ],
+  '1.4.26': [
+    'FAZR lists updated with the latest survey — two new INTERFAZE points.',
+  ],
   '1.4.25': [
     'Config now sets each staircase to Both ways, Up only, or Down only — routes respect your choice.',
   ],
@@ -320,7 +329,7 @@ const WHATS_NEW = {
     'New shortcuts: Food/Drink and INTERFAZE.',
   ],
 };
-const RELEASE_VERSIONS = ['1.4.25', '1.4.24', '1.4.23', '1.4.22', '1.4.21', '1.4.20', '1.4.19', '1.4.18', '1.4.17', '1.4.16', '1.4.15', '1.4.14', '1.4.13', '1.4.12', '1.4.11', '1.4.10', '1.4.9', '1.4.8', '1.4.7', '1.4.6', '1.4.5', '1.4.4', '1.4.3', '1.4.2', '1.4.1', '1.4.0', '1.3.7', '1.3.6', '1.3.5', '1.3.4', '1.3.3', '1.3.2', '1.3.1', '1.3.0', '1.2.0'];
+const RELEASE_VERSIONS = ['1.4.28', '1.4.27', '1.4.26', '1.4.25', '1.4.24', '1.4.23', '1.4.22', '1.4.21', '1.4.20', '1.4.19', '1.4.18', '1.4.17', '1.4.16', '1.4.15', '1.4.14', '1.4.13', '1.4.12', '1.4.11', '1.4.10', '1.4.9', '1.4.8', '1.4.7', '1.4.6', '1.4.5', '1.4.4', '1.4.3', '1.4.2', '1.4.1', '1.4.0', '1.3.7', '1.3.6', '1.3.5', '1.3.4', '1.3.3', '1.3.2', '1.3.1', '1.3.0', '1.2.0'];
 document.getElementById('ver').textContent = 'v' + APP_VERSION;
 /* Version tap (v1.4.10): tapping the version number in the header
    opens the release notes in their own sheet. */
@@ -393,7 +402,7 @@ function pickableList(spoilersOn, includeCrawls) {
   return ROOMS.filter(r => (r.level === 1 || r.level === 2) && (includeCrawls || !CRAWLS.includes(r.name)) && (spoilersOn || r.name !== 'Headshot Remixer'));
 }
 /* FAZR types in tier-2 order (v1.3.0, Allen: Portal included). */
-const FAZR_TYPES = ['FAZR', 'Movie Poster', 'Computer', 'INTERFAZE', 'FAZR-Portal'];
+const FAZR_TYPES = ['FAZR', 'Movie Poster', 'Computer', 'INTERFAZE', 'FAZR-Portal', 'Field Station'];
 /* Rooms holding a FAZR point of `type` ('ANY' = any type). Spoiler
    points are filtered out unless Spoilers are on, and Headshot
    Remixer is left out unless Spoilers are on — it holds a public FAZR

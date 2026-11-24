@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21",
+  "generated": "2026-11-23",
   "source": "Atlas9 Data — Rooms + Connections",
   "count": 59,
   "rooms": [
@@ -43,7 +43,8 @@
       "photo": null,
       "spoiler": false,
       "connections": [
-        "Containment Zone"
+        "Containment Zone",
+        "Lobby"
       ]
     },
     {
@@ -113,7 +114,7 @@
       ]
     },
     {
-      "name": "Crystal Cave, The",
+      "name": "Crystal Caverns",
       "official": true,
       "level": 1,
       "section": "rooms",
@@ -341,6 +342,7 @@
       "spoiler": false,
       "connections": [
         "Agent Onboarding",
+        "Box Office",
         "Containment Zone",
         "Elevator",
         "Employee Break Room",
@@ -652,7 +654,7 @@
       "spoiler": false,
       "connections": [
         "Concession Caverns",
-        "Crystal Cave, The",
+        "Crystal Caverns",
         "Power Supply",
         "Prototyzer",
         "Scavengers/TV Den"

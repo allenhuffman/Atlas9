@@ -7,6 +7,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Dates are the day each version went live. Versions before 1.2.0 are not in the
 app's in-app release notes; 1.1.1 is included from the launch record.
 
+## [1.4.28] - 2026-11-23
+
+- Room listings updated.
+
+## [1.4.27] - 2026-11-21
+
+- Field Station added to the FAZR list — the FACADE Field Lab and Lobby stations are now routable.
+
+## [1.4.26] - 2026-11-21
+
+- FAZR lists updated with the latest survey — two new INTERFAZE points.
+
+## [1.4.25] - 2026-11-20
+
+- Config now sets each staircase to Both ways, Up only, or Down only — routes respect your choice.
+
+## [1.4.24] - 2026-11-20
+
+- Eight rooms renamed for clarity — Lobby Arcade, Lobby Concessions, Lobby Restrooms, Lobby Stairs, Agent Onboarding, Elevator, Splice Bros. Pizza Restroom, Starbot Restroom.
+- Seven more Door notes from the sheet (25 in total).
+
 ## [1.4.23] - 2026-11-20
 
 - Door notes now read as full phrases ("through the…") throughout.
