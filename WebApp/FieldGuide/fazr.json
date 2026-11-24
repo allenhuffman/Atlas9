@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-22",
+  "generated": "2026-11-23",
   "source": "Atlas9 Data — FAZR",
   "count": 49,
   "fazr": [
@@ -136,7 +136,7 @@
       "type": "FAZR",
       "spoiler": false,
       "description": "on seats around The Spire",
-      "count": 8,
+      "count": 7,
       "photo": "photos/SpireSeat-fazr.jpg"
     },
     {
@@ -220,7 +220,7 @@
       "photo": "photos/TVDen-vhs-fazr.jpg"
     },
     {
-      "room": "Crystal Cave, The",
+      "room": "Crystal Caverns",
       "type": "FAZR",
       "spoiler": false,
       "description": "on the wall",

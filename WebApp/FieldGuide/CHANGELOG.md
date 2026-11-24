@@ -8,6 +8,14 @@ Dates are the day each version went live. Versions before 1.9.3 predate this
 repository — the app's earlier history lives in the V0 prototype snapshot
 (`FieldGuide-V0/`, version 1.8.18).
 
+## [1.17.33] - 2026-11-23
+
+- Corrected a room name.
+
+## [1.17.32] - 2026-11-22
+
+- Corrected a FAZR count.
+
 ## [1.17.31] - 2026-11-22
 
 - Added photos to FAZR points.
