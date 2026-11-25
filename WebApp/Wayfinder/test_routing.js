@@ -197,7 +197,8 @@ for (const id of ['updateBar', 'updateBtn', 'aboutBtn', 'installBtn', 'sheetWrap
 }
 check(html.includes('id="configCrawlsBtn"'), 'missing Config element #configCrawlsBtn');
 check(html.includes('scrollRouteIntoView'), 'missing scrollRouteIntoView helper (v1.3.2)');
-check(html.includes('padding-bottom: 100svh'), 'missing bottom scroll room (v1.3.3)');
+check(html.includes('fitBottomRoom'), 'missing exact-fit bottom scroll room (v1.3.3, v1.4.30)');
+check(html.includes("window.addEventListener('resize'"), 'missing resize re-fit for bottom scroll room (v1.4.30)');
 check(html.includes('stepnum'), 'missing numbered step badges (v1.3.2)');
 // v1.3.4: shortcut buttons are labels only, checked steps stay on
 // screen, and step taps do not scroll.
