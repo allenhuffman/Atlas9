@@ -7,6 +7,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Dates are the day each version went live. Versions before 1.2.0 are not in the
 app's in-app release notes; 1.1.1 is included from the launch record.
 
+## [1.4.31] - 2026-12-06
+
+- Update checks now follow the shared app pattern — on load, when the tab returns to view, or by hand. No more checking every 5 minutes.
+
 ## [1.4.30] - 2026-11-24
 
 - The empty screen past the footer is gone — the page now leaves exactly enough room for a route to scroll to the top, and no more.

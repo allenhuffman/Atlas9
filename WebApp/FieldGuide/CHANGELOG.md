@@ -8,6 +8,10 @@ Dates are the day each version went live. Versions before 1.9.3 predate this
 repository — the app's earlier history lives in the V0 prototype snapshot
 (`FieldGuide-V0/`, version 1.8.18).
 
+## [1.17.34] - 2026-12-06
+
+- Update checks now follow the shared app pattern — on load, when the tab returns to view, or by hand. No more checking every 5 minutes.
+
 ## [1.17.33] - 2026-11-23
 
 - Corrected a room name.
