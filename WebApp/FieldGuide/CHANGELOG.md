@@ -8,6 +8,10 @@ Dates are the day each version went live. Versions before 1.9.3 predate this
 repository — the app's earlier history lives in the V0 prototype snapshot
 (`FieldGuide-V0/`, version 1.8.18).
 
+## [1.17.38] - 2026-12-07
+
+- Install now has a strip under the header — "Add app to home screen" with a dismiss — so it is visible on arrival, not just in the footer and About.
+
 ## [1.17.37] - 2026-12-06
 
 - Release notes no longer repeat in About — tap the version number to see them.
