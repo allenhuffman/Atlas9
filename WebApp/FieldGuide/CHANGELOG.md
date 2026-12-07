@@ -8,6 +8,20 @@ Dates are the day each version went live. Versions before 1.9.3 predate this
 repository — the app's earlier history lives in the V0 prototype snapshot
 (`FieldGuide-V0/`, version 1.8.18).
 
+## [1.17.37] - 2026-12-06
+
+- Release notes no longer repeat in About — tap the version number to see them.
+
+## [1.17.36] - 2026-12-06
+
+- Check for updates and Install on Home Screen now sit at the top of the About sheet, the first thing you see when it opens.
+
+## [1.17.35] - 2026-12-06
+
+- The footer is now just "Data as of Dec 6, 2026" with About and Install — the Researcher/Dossier explanation already lives in About.
+- The title now links to atlas9.parkhopping.com.
+- About now shows the version and the full release notes.
+
 ## [1.17.34] - 2026-12-06
 
 - Update checks now follow the shared app pattern — on load, when the tab returns to view, or by hand. No more checking every 5 minutes.

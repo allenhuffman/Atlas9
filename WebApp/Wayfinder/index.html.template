@@ -25,6 +25,7 @@
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #111; color: #eee; }
   header { position: -webkit-sticky; position: sticky; top: 0; background: #111; padding: 12px 14px 8px; border-bottom: 1px solid #333; z-index: 2; }
   h1 { margin: 0; font-size: 22px; }
+  h1 a { color: inherit; text-decoration: none; }
   /* Header buttons (v1.3.0): same flex row + pill style as the Field
      Guide's Profile/Spoilers — the title wraps beside them on a
      narrow phone instead of running underneath. */
@@ -137,7 +138,7 @@
   #sheet.large { max-height: 95vh; padding: 16px 20px 32px; }
   #sheet .aboutBody { margin-top: 12px; font-size: 16px; line-height: 1.6; color: #ddd; }
   #sheet .aboutBody p { margin: 0 0 12px; }
-  /* Release Notes (v1.3.1): section heading + version lists in About. */
+  /* Release Notes (v1.3.1): version lists in the Release Notes sheet. */
   #sheet .aboutBody h3 { margin: 18px 0 6px; font-size: 17px; color: #fff; }
   #sheet .aboutBody ul { margin: 0 0 12px; padding-left: 20px; }
   #sheet .aboutBody li { margin-bottom: 4px; }
@@ -149,7 +150,7 @@
 <div id="updateBar" style="position:fixed;top:0;left:0;right:0;z-index:5;display:none;background:#e0a800;color:#111;font-size:15px;padding:10px 14px;align-items:center;gap:10px;justify-content:space-between"><span style="flex:1">A new version of Unofficial Atlas9 Wayfinder is available.</span><button id="updateBtn" style="font-size:15px;font-weight:bold;padding:6px 14px;border-radius:8px;border:1px solid #111;background:#111;color:#e0a800;cursor:pointer;white-space:nowrap">Update</button><button id="updateDismissBtn" style="font-size:15px;font-weight:bold;padding:6px 14px;border-radius:8px;border:1px solid #111;background:transparent;color:#111;cursor:pointer;white-space:nowrap">Dismiss</button></div>
 <header>
   <div class="toprow">
-    <h1>Unofficial Atlas9 Wayfinder <button id="ver" aria-label="Release notes"></button></h1>
+    <h1><a href="https://atlas9.parkhopping.com/">Unofficial Atlas9 Wayfinder</a> <button id="ver" aria-label="Release notes"></button></h1>
     <div class="topbtns">
       <button id="configBtn">Config</button>
       <button id="spoilerBtn" aria-pressed="false">Spoilers</button>
@@ -186,16 +187,27 @@
 
   <div id="route" class="hidden"></div>
 </main>
-<footer>Routes use public connections only — no hidden doors — unless Spoilers are on. Some rooms and routes only appear with Spoilers on. Crawls are left out unless you turn them on in Config. Data from the Atlas9 Data spreadsheet, same rooms file as the Unofficial Atlas9 Field Guide (fan-made, not affiliated with Atlas9). <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
+<footer>Data as of Dec 6, 2026. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
 <div id="sheetWrap"><div id="sheet"></div></div>
 <script>
-const APP_VERSION = '1.4.31';
+const APP_VERSION = '1.4.34';
 /* Release notes (v1.3.1): one short list per version, newest first in
-   About's Release Notes section. The What's new sheet shows only the
-   current version's list. Keep each note to one plain sentence — and
-   never name a hidden room or route in a note a spoilers-off user
-   could read. */
+   the Release Notes sheet (tap the version number to open it).
+   The What's new sheet shows only the current version's list. Keep
+   each note to one plain sentence — and never name a hidden room or
+   route in a note a spoilers-off user could read. */
 const WHATS_NEW = {
+  '1.4.34': [
+    'Release notes no longer repeat in About — tap the version number to see them.',
+  ],
+  '1.4.33': [
+    'Check for updates and Install on Home Screen are confirmed at the top of the About sheet, the first thing you see when it opens — now the shared pattern across all four apps.',
+  ],
+  '1.4.32': [
+    'The footer is now just "Data as of Dec 6, 2026" with About and Install — the routes and spoilers explanation already lives in About.',
+    'The title now links to atlas9.parkhopping.com.',
+    'About now shows the version.',
+  ],
   '1.4.31': [
     'Update checks now follow the shared app pattern — on load, when the tab returns to view, or by hand. No more checking every 5 minutes.',
   ],
@@ -343,7 +355,7 @@ const WHATS_NEW = {
     'New shortcuts: Food/Drink and INTERFAZE.',
   ],
 };
-const RELEASE_VERSIONS = ['1.4.31', '1.4.30', '1.4.29', '1.4.28', '1.4.27', '1.4.26', '1.4.25', '1.4.24', '1.4.23', '1.4.22', '1.4.21', '1.4.20', '1.4.19', '1.4.18', '1.4.17', '1.4.16', '1.4.15', '1.4.14', '1.4.13', '1.4.12', '1.4.11', '1.4.10', '1.4.9', '1.4.8', '1.4.7', '1.4.6', '1.4.5', '1.4.4', '1.4.3', '1.4.2', '1.4.1', '1.4.0', '1.3.7', '1.3.6', '1.3.5', '1.3.4', '1.3.3', '1.3.2', '1.3.1', '1.3.0', '1.2.0'];
+const RELEASE_VERSIONS = ['1.4.34', '1.4.33', '1.4.32', '1.4.30', '1.4.29', '1.4.28', '1.4.27', '1.4.26', '1.4.25', '1.4.24', '1.4.23', '1.4.22', '1.4.21', '1.4.20', '1.4.19', '1.4.18', '1.4.17', '1.4.16', '1.4.15', '1.4.14', '1.4.13', '1.4.12', '1.4.11', '1.4.10', '1.4.9', '1.4.8', '1.4.7', '1.4.6', '1.4.5', '1.4.4', '1.4.3', '1.4.2', '1.4.1', '1.4.0', '1.3.7', '1.3.6', '1.3.5', '1.3.4', '1.3.3', '1.3.2', '1.3.1', '1.3.0', '1.2.0'];
 document.getElementById('ver').textContent = 'v' + APP_VERSION;
 /* Version tap (v1.4.10): tapping the version number in the header
    opens the release notes in their own sheet. */
@@ -1516,11 +1528,11 @@ function aboutHTML() {
     '<p><button id="aboutCheckUpdate" style="font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;cursor:pointer">Check for updates</button> <span id="aboutUpdateMsg" style="color:#999;font-size:14px"></span></p>' +
     (isStandalone ? '' : '<p><button id="aboutInstall" style="font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;cursor:pointer">Install on Home Screen</button></p>') +
     '<p>Unofficial Atlas9 Wayfinder is a fan-made wayfinding tool for the Atlas9 experience in Kansas City, KS. It is not affiliated with Atlas9.</p>' +
+    '<p>Version v' + APP_VERSION + '.</p>' +
     '<p>Pick the room you are in, then pick a category — Stairs, Elevator, Food, Restroom, Exit or FAZR — and choose Nearest or a specific one. FAZR offers FAZR, Movie Poster, Computer, INTERFAZE and FAZR-Portal. Or pick any room to go to: search matches room names and descriptions, so “guitar” or “bar” finds a room even when you don’t know its name.</p>' +
     '<p><strong>Config</strong> (top right) holds <strong>Avoid stairs</strong>, which routes by elevator only, and <strong>Include crawls</strong>, which lets routes use the crawl passages. It also holds <strong>per-staircase directions</strong> — each staircase can be Both ways, Up only, or Down only. <strong>Spoilers</strong> (top right) enables hidden routes and hidden items. Spoilers are off on every launch.</p>' +
     '<p>The <strong>flag</strong> (top right) reports a FAZR, Computer, Movie Poster or INTERFAZE that is listed but not there, or there but not listed. The <strong>share</strong> icon (top right) shares the app with a QR code or a link.</p>' +
     '<p>Your starting room and settings are saved on this phone only. There is no account and nothing is sent to a server. <strong>Spoilers</strong> are never saved — they start off every time you open the app.</p>' +
-    '<h3>Release Notes</h3>' + releaseNotesHTML() +
     '</div>';
 }
 function openAbout() {

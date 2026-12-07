@@ -223,7 +223,11 @@ check((html.match(/scrollRouteIntoView\(\);/g) || []).length === 1, 'scrollRoute
 check((html.match(/<span class="chev">/g) || []).length === 1, 'chevron must appear exactly once (picker rows only, not route steps)');
 check(html.includes('a9nav-seen-version'), 'missing seen-version key for What\'s new');
 check(html.includes("'" + appVersion + "': ["), 'WHATS_NEW must have notes for the shipped version ' + appVersion);
-check(html.indexOf('aboutCheckUpdate') < html.indexOf("'<h3>Release Notes</h3>'"), 'Check for updates must sit above Release Notes in About');
+// v1.4.34: Release Notes no longer repeat in About — they live only in
+// their own sheet (tap the version number). Check for updates stays at
+// the top of About, above the description.
+check(!html.includes("'<h3>Release Notes</h3>'"), 'About must not repeat the Release Notes (v1.4.34)');
+check(html.indexOf('aboutCheckUpdate') < html.indexOf('fan-made wayfinding tool'), 'Check for updates must sit at the top of About, above the description (v1.4.33, v1.4.34)');
 check(!html.includes('Headshot Remixer isn\u2019t listed'), 'footer must not name the hidden room');
 check(!html.includes('shows hidden things'), 'About must not name hidden things');
 // v1.4.0: Share + Report header icons, FAZR prefix fix, Nearest-default.

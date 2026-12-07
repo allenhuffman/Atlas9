@@ -14,6 +14,7 @@
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #111; color: #eee; }
   header { position: -webkit-sticky; position: sticky; top: 0; background: #111; padding: 12px 14px 8px; border-bottom: 1px solid #333; z-index: 2; }
   h1 { margin: 0 0 8px; font-size: 22px; }
+  h1 a { color: inherit; text-decoration: none; }
   h1 small { font-weight: normal; color: #999; font-size: 14px; }
   #ver { color: #e0a800; font-size: 13px; font-weight: normal; margin-left: 6px; background: none; border: none; padding: 0; cursor: pointer; font-family: inherit; }
   .toprow { display: flex; align-items: center; justify-content: space-between; }
@@ -178,7 +179,7 @@
 <div id="updateBar" style="position:fixed;top:0;left:0;right:0;z-index:5;display:none;background:#e0a800;color:#111;font-size:15px;padding:10px 14px;align-items:center;gap:10px;justify-content:space-between"><span style="flex:1">A new version of the guide is available.</span><button id="updateBtn" style="font-size:15px;font-weight:bold;padding:6px 14px;border-radius:8px;border:1px solid #111;background:#111;color:#e0a800;cursor:pointer;white-space:nowrap">Update</button><button id="updateDismissBtn" style="font-size:15px;font-weight:bold;padding:6px 14px;border-radius:8px;border:1px solid #111;background:transparent;color:#111;cursor:pointer;white-space:nowrap">Dismiss</button></div>
 <header>
   <div class="toprow">
-    <h1>Unofficial Atlas9 Field Guide <button id="ver" aria-label="Release notes"></button></h1>
+    <h1><a href="https://atlas9.parkhopping.com/">Unofficial Atlas9 Field Guide</a> <button id="ver" aria-label="Release notes"></button></h1>
     <div class="topbtns">
       <button id="configBtn">Config</button>
       <button id="spoilerBtn" aria-pressed="true">Spoilers</button>
@@ -217,9 +218,9 @@
 <div id="count"></div>
 <div id="list"></div>
 <div id="sheetWrap"><div id="sheet"></div></div>
-<footer>Researcher mode lists every room and person to check off as you visit them — phones, numbers, and FAZR points stay hidden until you find and report them. Dossier mode is the full reference (spoilers): rooms, people, phones, and phone numbers with their details, plus FAZR points and the timeline. Data from the Atlas9 Data spreadsheet (fan-made, not affiliated with Atlas9). Rooms: * = official exhibit name from atlas9.com/featured-artists. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
+<footer>Data as of Dec 6, 2026. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
 <script>
-const APP_VERSION = '1.17.34';
+const APP_VERSION = '1.17.37';
 /* Physical keyboard: desktop browsers have a fine pointer (mouse/trackpad);
    phones and tablets have a coarse pointer (touch) and no keyboard. The hunt
    input stays readonly on touch devices so the on-screen keyboard never pops
@@ -448,6 +449,9 @@ const WELCOME_KEY = 'a9-welcomed';
    in the header opens this list, newest first. Notes stay terse and never
    name anything hidden — no hidden FAZR, hidden door, or hidden room. */
 const WHATS_NEW = {
+  '1.17.37': ['Release notes no longer repeat in About — tap the version number to see them.'],
+  '1.17.36': ['Check for updates and Install on Home Screen now sit at the top of the About sheet, the first thing you see when it opens.'],
+  '1.17.35': ['The footer is now just "Data as of Dec 6, 2026" with About and Install — the Researcher/Dossier explanation already lives in About.', 'The title now links to atlas9.parkhopping.com.', 'About now shows the version and the full release notes.'],
   '1.17.34': ['Update checks now follow the shared app pattern — on load, when the tab returns to view, or by hand. No more checking every 5 minutes.'],
   '1.17.33': ['Corrected a room name.'],
   '1.17.32': ['Corrected a FAZR count.'],
@@ -485,7 +489,7 @@ const WHATS_NEW = {
   '1.17.0': ['Researcher and Dossier share the same category lists; Researcher shows only what you found.'],
   '1.16.0': ['Researcher reworked as Log a Find.', 'Room descriptions split into a public description and a spoiler-only detail.']
 };
-const RELEASE_VERSIONS = ['1.17.34', '1.17.33', '1.17.32', '1.17.31', '1.17.30', '1.17.29', '1.17.28', '1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
+const RELEASE_VERSIONS = ['1.17.37', '1.17.36', '1.17.35', '1.17.34', '1.17.33', '1.17.32', '1.17.31', '1.17.30', '1.17.29', '1.17.28', '1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
 function releaseNotesHTML() {
   let html = '';
   for (const v of RELEASE_VERSIONS) {
@@ -533,13 +537,14 @@ function openWhatsNew(version) {
 function aboutHTML() {
   return '<h2>About this app</h2>' +
     '<div class="aboutBody">' +
+    '<p><button id="aboutCheckUpdate" style="font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;cursor:pointer">Check for updates</button> <span id="aboutUpdateMsg" style="color:#999;font-size:14px"></span></p>' +
+    (isStandalone ? '' : '<p><button id="aboutInstall" style="font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;cursor:pointer">Install on Home Screen</button></p>') +
     '<p>The Unofficial Atlas9 Field Guide is a fan-made research tool and reference for the Atlas9 experience in Kansas City, KS. It is not affiliated with Atlas9.</p>' +
+    '<p>Version v' + APP_VERSION + '.</p>' +
     '<p><strong>Researcher mode</strong> lists every room and person — check them off as you visit them. The phones, numbers, and FAZR points stay hidden until you find them: each of those lists has a <strong>Report</strong> option at the top to log a find that isn’t in your list yet. <strong>Dossier mode</strong> is the full reference, with spoilers: rooms, people, phones, and phone numbers with their details.</p>' +
     '<p><strong>Nothing you do here is stored on a server.</strong> Your profile, the numbers you found, and the rooms you marked visited are saved only on this device. An app update can reset them — that’s expected, not a bug. If you delete the app or clear its data, they will be lost.</p>' +
     '<p><strong>The only thing that ever leaves your device is a report you choose to send.</strong> When you tap “Report this find,” “Report this number,” or “Submit a research note,” that report — and only that report — is sent to Allen for review. Nothing is sent automatically.</p>' +
     '<p>Found something that belongs in the Dossier — a detail, a correction, a sighting? <button id="aboutResearchNote" style="font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;cursor:pointer">Submit a research note</button></p>' +
-    '<p><button id="aboutCheckUpdate" style="font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;cursor:pointer">Check for updates</button> <span id="aboutUpdateMsg" style="color:#999;font-size:14px"></span></p>' +
-    (isStandalone ? '' : '<p><button id="aboutInstall" style="font-size:15px;padding:9px 16px;border-radius:8px;border:1px solid #555;background:#2a2a2a;color:#eee;cursor:pointer">Install on Home Screen</button></p>') +
     '</div>';
 }
 function openAbout() {
