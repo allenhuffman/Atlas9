@@ -228,9 +228,9 @@
 <div id="count"></div>
 <div id="list"></div>
 <div id="sheetWrap"><div id="sheet"></div></div>
-<footer>Data as of Dec 6, 2026. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
+<footer>Data as of Dec 18, 2026. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
 <script>
-const APP_VERSION = '1.17.38';
+const APP_VERSION = '1.17.41';
 /* Physical keyboard: desktop browsers have a fine pointer (mouse/trackpad);
    phones and tablets have a coarse pointer (touch) and no keyboard. The hunt
    input stays readonly on touch devices so the on-screen keyboard never pops
@@ -459,6 +459,9 @@ const WELCOME_KEY = 'a9-welcomed';
    in the header opens this list, newest first. Notes stay terse and never
    name anything hidden — no hidden FAZR, hidden door, or hidden room. */
 const WHATS_NEW = {
+  '1.17.41': ['Fixed a telephone photo.'],
+  '1.17.40': ['Room photos added.'],
+  '1.17.39': ['Room listings updated.'],
   '1.17.38': ['Install now has a strip under the header \u2014 \u201cAdd app to home screen\u201d with a dismiss \u2014 so it is visible on arrival, not just in the footer and About.'],
   '1.17.37': ['Release notes no longer repeat in About — tap the version number to see them.'],
   '1.17.36': ['Check for updates and Install on Home Screen now sit at the top of the About sheet, the first thing you see when it opens.'],
@@ -500,7 +503,7 @@ const WHATS_NEW = {
   '1.17.0': ['Researcher and Dossier share the same category lists; Researcher shows only what you found.'],
   '1.16.0': ['Researcher reworked as Log a Find.', 'Room descriptions split into a public description and a spoiler-only detail.']
 };
-const RELEASE_VERSIONS = ['1.17.37', '1.17.36', '1.17.35', '1.17.34', '1.17.33', '1.17.32', '1.17.31', '1.17.30', '1.17.29', '1.17.28', '1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
+const RELEASE_VERSIONS = ['1.17.41', '1.17.40', '1.17.39', '1.17.38', '1.17.37', '1.17.36', '1.17.35', '1.17.34', '1.17.33', '1.17.32', '1.17.31', '1.17.30', '1.17.29', '1.17.28', '1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
 function releaseNotesHTML() {
   let html = '';
   for (const v of RELEASE_VERSIONS) {
@@ -854,7 +857,7 @@ function roomSheet(r) {
    message says to turn spoilers on. */
 const WF_STAIRS = ['Theater Stairs', 'Jazz Club Stairs', 'Scavengers Stairs', 'Stairs (Lobby/Starbot)'];
 const WF_ELEVATOR = ['Elevator (Lobby/Starbot)'];
-const WF_CRAWLS = ['Theater Crawl', 'Hypnotizer Crawl', 'Concession Crawl'];
+const WF_CRAWLS = ['Duct Crawl', 'Hypnotizer Crawl', 'Concession Crawl'];
 /* Wayfinder state is session-only (not persisted): the starting room, the
    destination, and the two toggles (Stairs default, Crawls off default). */
 let wfFrom = null;
@@ -866,7 +869,12 @@ function wfBuildGraph(spoilersOn) {
   const g = new Map();
   for (const r of data.rooms) g.set(r.name, new Set());
   for (const r of data.rooms) {
-    for (const c of (r.connections || [])) {
+    /* Crawls last (v1.17.39, matching the Wayfinder): BFS explores
+       neighbors in insertion order, so at equal length a route
+       through regular rooms beats one through a crawl. */
+    const conns = (r.connections || []).slice().sort((a, b) =>
+      (WF_CRAWLS.includes(a) ? 1 : 0) - (WF_CRAWLS.includes(b) ? 1 : 0));
+    for (const c of conns) {
       if (!g.has(c)) continue;
       g.get(r.name).add(c);
       if (spoilersOn) g.get(c).add(r.name);

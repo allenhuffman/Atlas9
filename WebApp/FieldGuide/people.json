@@ -1,48 +1,48 @@
 {
-  "generated": "2026-11-21",
+  "generated": "2026-12-18",
   "source": "Atlas9 Data — People",
   "count": 7,
   "people": [
     {
       "name": "Agent 00",
       "description": "F.A.C.A.D.E. agent in charge.",
-      "photo": "photos/agent00.jpg",
+      "photo": "photos/Agent00.jpg",
       "whereEncountered": "Onboarding TV, or in attraction."
     },
     {
       "name": "Arthur McAllistor",
       "description": "Opened the first Atlas Theater in 1951 at age 18. Founded Atlas CineCorp.",
-      "photo": "photos/arthur.jpg",
+      "photo": "photos/ArthurMcAllistor.jpg",
       "whereEncountered": "Voicemails."
     },
     {
       "name": "Blair Paul",
       "description": "Theater manager.",
-      "photo": "photos/blair.jpg",
+      "photo": "photos/BlairPaul.jpg",
       "whereEncountered": "Onboarding TV, Employee Breakroom TV."
     },
     {
       "name": "Burny",
       "description": "A talking oversized kernel of popcorn.",
-      "photo": "photos/burny.jpg",
+      "photo": "photos/Burny.jpg",
       "whereEncountered": "Onboarding TV, Employee Breakroom TV, social media."
     },
     {
       "name": "Casper Voss",
       "description": "Assistant Figurehead of F.A.C.A.D.E.",
-      "photo": "photos/casper.jpg",
+      "photo": "photos/CasperVoss.jpg",
       "whereEncountered": "Onboarding TV, Theater movie loop."
     },
     {
       "name": "Frank Roberts",
       "description": "Projectionist that invented the HOLOMAX system.",
-      "photo": "photos/frank.jpg",
+      "photo": "photos/FrankRoberts.jpg",
       "whereEncountered": "Onboarding TV, social media."
     },
     {
       "name": "Melissa Hartwell",
       "description": "Theater manager.",
-      "photo": "photos/melissa.jpg",
+      "photo": "photos/MelissaHartwell.jpg",
       "whereEncountered": "Telephone call."
     }
   ]

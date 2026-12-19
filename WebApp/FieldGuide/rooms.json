@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-12-18",
   "source": "Atlas9 Data — Rooms + Connections",
-  "count": 59,
+  "count": 61,
   "rooms": [
     {
       "name": "Agent Onboarding",
@@ -10,7 +10,7 @@
       "section": "other",
       "artists": [],
       "description": "Orientation area with the TV mounted on the wall",
-      "photo": null,
+      "photo": "photos/AgentOnboarding.jpg",
       "spoiler": false,
       "connections": [
         "Lobby"
@@ -25,7 +25,7 @@
         "Cory Hinesley"
       ],
       "description": "Storage room where the Polybius arcade machine is",
-      "photo": null,
+      "photo": "photos/StorageArea.jpg",
       "spoiler": false,
       "connections": [
         "Employee Break Room",
@@ -40,7 +40,7 @@
       "section": "other",
       "artists": [],
       "description": "Ticket counter",
-      "photo": null,
+      "photo": "photos/BoxOffice.jpg",
       "spoiler": false,
       "connections": [
         "Containment Zone",
@@ -56,7 +56,7 @@
         "Haze Labs"
       ],
       "description": "Mirrored walls with video displays and a pedestal in the middle",
-      "photo": null,
+      "photo": "photos/ChantOfTheMesmerite.jpg",
       "spoiler": false,
       "connections": [
         "Mirror Brick Hallway"
@@ -72,7 +72,7 @@
         "Jason Comotto"
       ],
       "description": "Giant popcorn, candy and soda/pop cup",
-      "photo": null,
+      "photo": "photos/ConcessionCaverns.jpg",
       "spoiler": false,
       "connections": [
         "Concession Crawl",
@@ -89,8 +89,8 @@
       "section": "other",
       "artists": [],
       "description": "",
-      "photo": null,
-      "spoiler": true,
+      "photo": "photos/ConcessionCrawl.jpg",
+      "spoiler": false,
       "connections": [
         "Concession Caverns",
         "Sapphire Jazz Club"
@@ -103,14 +103,15 @@
       "section": "other",
       "artists": [],
       "description": "Box office, RV, lockers, gift shop and Splice Bros. pizza",
-      "photo": null,
+      "photo": "photos/ContainmentZone.jpg",
       "spoiler": false,
       "connections": [
         "Box Office",
         "Gift Shop",
         "Lobby",
         "Splice Bros Pizza & Pub",
-        "VERA"
+        "VERA",
+        "Lockers"
       ]
     },
     {
@@ -122,7 +123,7 @@
         "Dennis Butt"
       ],
       "description": "Cavern with colorful crystals and cave drawings on the wall",
-      "photo": null,
+      "photo": "photos/CrystalCaverns.jpg",
       "spoiler": false,
       "connections": [
         "Scavengers"
@@ -135,7 +136,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Color changing walls and podium station in the middle with controls that play sound loops",
-      "photo": null,
+      "photo": "photos/DubDen.jpg",
       "spoiler": false,
       "connections": [
         "Film Storage",
@@ -149,7 +150,7 @@
       "section": "other",
       "artists": [],
       "description": "",
-      "photo": null,
+      "photo": "photos/LobbyElevator.jpg",
       "spoiler": false,
       "connections": [
         "Lobby",
@@ -165,7 +166,7 @@
         "Cory Hinesley"
       ],
       "description": "Sink, cabinets, refrigerator, trash can and TV set",
-      "photo": null,
+      "photo": "photos/BreakRoom-kitchen.jpg",
       "spoiler": false,
       "spoilerDetail": "Hidden door behind soda machine. Trash can screams. Refrigerator makes noise when opened.",
       "connections": [
@@ -188,12 +189,12 @@
         "Tinius"
       ],
       "description": "Agents room",
-      "photo": null,
+      "photo": "photos/FACADEFieldLab.jpg",
       "spoiler": false,
       "connections": [
         "Lobby",
         "Power Supply",
-        "Theater Crawl"
+        "Duct Crawl"
       ]
     },
     {
@@ -205,7 +206,7 @@
         "Cory Hinesley"
       ],
       "description": "Desk with computer, couch bed, and film canisters",
-      "photo": null,
+      "photo": "photos/FilmStorage.jpg",
       "spoiler": false,
       "connections": [
         "Dub Den",
@@ -219,7 +220,7 @@
       "section": "other",
       "artists": [],
       "description": "Store selling Atlas9 merchandise",
-      "photo": null,
+      "photo": "photos/GiftShop.jpg",
       "spoiler": false,
       "connections": [
         "Containment Zone"
@@ -234,7 +235,7 @@
         "Austin Lionberger"
       ],
       "description": "Table in front of a grey wall of weapons",
-      "photo": null,
+      "photo": "photos/GrayscaleSwords.jpg",
       "spoiler": false,
       "connections": [
         "Sapphire Jazz Club Balcony",
@@ -249,7 +250,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Portraits/photos all over the walls",
-      "photo": null,
+      "photo": "photos/HeadshotRemixer.jpg",
       "spoiler": true,
       "connections": [
         "Employee Break Room",
@@ -263,16 +264,16 @@
       "section": "other",
       "artists": [],
       "description": "",
-      "photo": null,
-      "spoiler": true,
+      "photo": "photos/HypnotizerCrawl.jpg",
+      "spoiler": false,
       "connections": [
-        "Hypnotizer Room, The",
+        "Hypnotizer Room",
         "Party Room (Fun Zone)",
         "Round Mirrors"
       ]
     },
     {
-      "name": "Hypnotizer Room, The",
+      "name": "Hypnotizer Room",
       "official": true,
       "level": 1,
       "section": "rooms",
@@ -280,11 +281,11 @@
         "Jeremy Collins"
       ],
       "description": "Blacklight room with swirling patterns on the walls",
-      "photo": null,
+      "photo": "photos/Hypnotizer.jpg",
       "spoiler": false,
       "connections": [
         "Hypnotizer Crawl",
-        "Mesmerite, The",
+        "Mesmerite",
         "Sapphire Jazz Club"
       ]
     },
@@ -295,7 +296,7 @@
       "section": "other",
       "artists": [],
       "description": "Stairs connecting Sapphire Jazz Club and Sapphire Jazz Club Balcony",
-      "photo": null,
+      "photo": "photos/JazzClubStairs.jpg",
       "spoiler": false,
       "connections": [
         "Sapphire Jazz Club",
@@ -309,7 +310,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Hallway with red letters on the ceiling",
-      "photo": null,
+      "photo": "photos/LetterHallway.jpg",
       "spoiler": false,
       "connections": [
         "StarBot",
@@ -325,7 +326,7 @@
         "Dennis Butt"
       ],
       "description": "Made of giant red vine or licorice",
-      "photo": null,
+      "photo": "photos/LicoriceLounge.jpg",
       "spoiler": false,
       "connections": [
         "Concession Caverns"
@@ -338,7 +339,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Central open area containing concessions and the arcade",
-      "photo": null,
+      "photo": "photos/Lobby.jpg",
       "spoiler": false,
       "connections": [
         "Agent Onboarding",
@@ -351,7 +352,7 @@
         "Lobby Concessions",
         "Lobby Restrooms",
         "Lobby Stairs",
-        "MossMan",
+        "Mossman",
         "Sapphire Stroll",
         "Theater"
       ]
@@ -363,7 +364,7 @@
       "section": "other",
       "artists": [],
       "description": "Arcade games, pinball, two photo booths",
-      "photo": null,
+      "photo": "photos/LobbyArcade.jpg",
       "spoiler": false,
       "spoilerDetail": "One of the Photobooths is a secret entrance to Headshot Remixer.",
       "connections": [
@@ -378,20 +379,7 @@
       "section": "other",
       "artists": [],
       "description": "Snack bar with hot dogs, soda/pop, popcorn",
-      "photo": null,
-      "spoiler": false,
-      "connections": [
-        "Lobby"
-      ]
-    },
-    {
-      "name": "Lobby Restrooms",
-      "official": false,
-      "level": 1,
-      "section": "other",
-      "artists": [],
-      "description": "Large, multi-stall restrooms",
-      "photo": null,
+      "photo": "photos/LobbyConcessions.jpg",
       "spoiler": false,
       "connections": [
         "Lobby"
@@ -404,7 +392,7 @@
       "section": "other",
       "artists": [],
       "description": "",
-      "photo": null,
+      "photo": "photos/LobbyStairs.jpg",
       "spoiler": false,
       "connections": [
         "Lobby",
@@ -420,7 +408,7 @@
         "Haze Labs"
       ],
       "description": "Alley with drawings on the walls",
-      "photo": null,
+      "photo": "photos/MalachisAlley.jpg",
       "spoiler": false,
       "connections": [
         "Sapphire Jazz Club Balcony",
@@ -428,7 +416,7 @@
       ]
     },
     {
-      "name": "Mesmerite, The",
+      "name": "Mesmerite",
       "official": true,
       "level": 1,
       "section": "rooms",
@@ -436,10 +424,10 @@
         "Tyler Schrader"
       ],
       "description": "Large color changing sculpture",
-      "photo": null,
+      "photo": "photos/Mesmerite.jpg",
       "spoiler": false,
       "connections": [
-        "Hypnotizer Room, The",
+        "Hypnotizer Room",
         "Round Mirrors"
       ]
     },
@@ -452,7 +440,7 @@
         "Haze Labs"
       ],
       "description": "Dark hallway made of square mirror bricks",
-      "photo": null,
+      "photo": "photos/MirrorBrickHallway.jpg",
       "spoiler": false,
       "connections": [
         "Chant of the Mesmerite",
@@ -461,7 +449,7 @@
       ]
     },
     {
-      "name": "MossMan",
+      "name": "Mossman",
       "official": true,
       "level": 1,
       "section": "rooms",
@@ -469,7 +457,7 @@
         "Rachel Eilts"
       ],
       "description": "Inner lobby overgrown with jungle vegetation, vines, trees",
-      "photo": null,
+      "photo": "photos/Mossman.jpg",
       "spoiler": false,
       "spoilerDetail": "Look for the moss covered arm.",
       "connections": [
@@ -489,12 +477,13 @@
         "Jason Comotto"
       ],
       "description": "Party room with the giant table, trash can, and presents",
-      "photo": null,
+      "photo": "photos/PartyRoom.jpg",
       "spoiler": false,
       "spoilerDetail": "Secret crawl under the table.",
       "connections": [
         "Concession Caverns",
-        "Sapphire Jazz Club"
+        "Sapphire Jazz Club",
+        "Tunnel"
       ],
       "spoilerConnections": [
         "Hypnotizer Crawl"
@@ -507,8 +496,8 @@
       "section": "other",
       "artists": [],
       "description": "Photo booth",
-      "photo": null,
-      "spoiler": true,
+      "photo": "photos/PhotoBoothLeft.jpg",
+      "spoiler": false,
       "spoilerDetail": "passage through the back of the booth leads to the Headshot Remixer; a FAZR is hidden inside",
       "connections": [
         "Lobby Arcade"
@@ -524,13 +513,13 @@
       "section": "rooms",
       "artists": [],
       "description": "Desks and large machine with two levers",
-      "photo": null,
+      "photo": "photos/PowerSupply.jpg",
       "spoiler": false,
       "connections": [
         "FACADE Field Lab",
-        "MossMan",
+        "Mossman",
         "Scavengers",
-        "Theater Crawl"
+        "Duct Crawl"
       ]
     },
     {
@@ -542,7 +531,7 @@
         "Cory Hinesley"
       ],
       "description": "HOLOMAX projector",
-      "photo": null,
+      "photo": "photos/ProjectionRoom.jpg",
       "spoiler": false,
       "spoilerDetail": "Secret door into Speakereasy.",
       "connections": [
@@ -560,11 +549,11 @@
       "section": "rooms",
       "artists": [],
       "description": "Projection screen and sample station",
-      "photo": null,
+      "photo": "photos/Prototyzer.jpg",
       "spoiler": false,
       "connections": [
         "Concession Caverns",
-        "MossMan",
+        "Mossman",
         "Scavengers"
       ]
     },
@@ -575,11 +564,12 @@
       "section": "rooms",
       "artists": [],
       "description": "Round mirrors on the wall",
-      "photo": null,
+      "photo": "photos/RoundMirrors.jpg",
       "spoiler": false,
       "connections": [
         "Hypnotizer Crawl",
-        "Mesmerite, The"
+        "Mesmerite",
+        "Tunnel"
       ]
     },
     {
@@ -591,14 +581,14 @@
         "Chase Hanna"
       ],
       "description": "Performance area with small stage with microphone stand, and circular tower in the middle, and stairs",
-      "photo": null,
+      "photo": "photos/JazzClub.jpg",
       "spoiler": false,
       "connections": [
         "Atlas9 Storage",
         "Concession Crawl",
-        "Hypnotizer Room, The",
+        "Hypnotizer Room",
         "Jazz Club Stairs",
-        "MossMan",
+        "Mossman",
         "Party Room (Fun Zone)",
         "Sapphire Stroll"
       ]
@@ -612,7 +602,7 @@
         "Chase Hanna"
       ],
       "description": "Balcony looking down on a performance area with a circular tower in the middle, and stairs",
-      "photo": null,
+      "photo": "photos/JazzClubBalcony.jpg",
       "spoiler": false,
       "connections": [
         "Dub Den",
@@ -629,13 +619,13 @@
       "section": "rooms",
       "artists": [],
       "description": "Prism mirror hallway",
-      "photo": null,
+      "photo": "photos/SapphireStroll.jpg",
       "spoiler": false,
       "connections": [
         "Atlas9 Storage",
         "Employee Break Room",
         "Lobby",
-        "MossMan",
+        "Mossman",
         "Sapphire Jazz Club"
       ]
     },
@@ -650,7 +640,7 @@
         "Dennis Butt"
       ],
       "description": "Cartoon-like underwater area with squid, random toys and netting",
-      "photo": null,
+      "photo": "photos/Scavengers.jpg",
       "spoiler": false,
       "connections": [
         "Concession Caverns",
@@ -667,7 +657,7 @@
       "section": "other",
       "artists": [],
       "description": "",
-      "photo": null,
+      "photo": "photos/ScavengersStairs.jpg",
       "spoiler": false,
       "connections": [
         "Scavengers/Green Hallway",
@@ -681,7 +671,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Walkway",
-      "photo": null,
+      "photo": "photos/ScavengersUpper.jpg",
       "spoiler": false,
       "connections": [
         "Grayscale Swords",
@@ -696,7 +686,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Drums",
-      "photo": null,
+      "photo": "photos/BattleDrums.jpg",
       "spoiler": false,
       "connections": [
         "Scavengers Upper",
@@ -710,7 +700,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Green hallway with dashed lines along the wall like on a treasure map, leading to an ‘X’ on the wall above a green treasure chest",
-      "photo": null,
+      "photo": "photos/GreenHallway.jpg",
       "spoiler": false,
       "connections": [
         "Scavengers Stairs",
@@ -726,7 +716,7 @@
       "section": "rooms",
       "artists": [],
       "description": "School desks",
-      "photo": null,
+      "photo": "photos/SchoolDesks.jpg",
       "spoiler": false,
       "connections": [
         "Grayscale Swords",
@@ -742,7 +732,7 @@
         "Erick Bachmann"
       ],
       "description": "Wall of TVs, giant guitar, VHS video tapes",
-      "photo": null,
+      "photo": "photos/TVDen.jpg",
       "spoiler": false,
       "connections": [
         "Scavengers",
@@ -756,7 +746,7 @@
       "section": "rooms",
       "artists": [],
       "description": "Red room with speakers all over the ceiling and a bar serving drinks, beer, wine, cocktails and food",
-      "photo": null,
+      "photo": "photos/Speakereasy.jpg",
       "spoiler": false,
       "connections": [
         "Projection Room",
@@ -772,7 +762,7 @@
         "Cory Hinesley"
       ],
       "description": "Pizza restaurant with bar, pool table, cocktail arcade games",
-      "photo": null,
+      "photo": "photos/SpliceBrosPizza.jpg",
       "spoiler": false,
       "connections": [
         "Containment Zone",
@@ -801,7 +791,7 @@
         "Tinius"
       ],
       "description": "Sci-fi spaceship",
-      "photo": null,
+      "photo": "photos/Starbot.jpg",
       "spoiler": false,
       "connections": [
         "Elevator",
@@ -834,7 +824,7 @@
         "Haze Labs"
       ],
       "description": "Mirrored walls, floor and ceiling that looks like it goes up to infinity",
-      "photo": null,
+      "photo": "photos/TempleOfTheIris.jpg",
       "spoiler": false,
       "connections": [
         "Mirror Brick Hallway"
@@ -849,16 +839,16 @@
         "Joshuah Jest"
       ],
       "description": "Movie theater with performance stage",
-      "photo": null,
+      "photo": "photos/Theater.jpg",
       "spoiler": false,
       "connections": [
         "Lobby",
-        "Theater Crawl",
+        "Duct Crawl",
         "Theater Stairs"
       ]
     },
     {
-      "name": "Theater Crawl",
+      "name": "Duct Crawl",
       "official": false,
       "level": 1,
       "section": "other",
@@ -866,8 +856,8 @@
         "Austin Lionberger"
       ],
       "description": "",
-      "photo": null,
-      "spoiler": true,
+      "photo": "photos/TheaterCrawl.jpg",
+      "spoiler": false,
       "connections": [
         "FACADE Field Lab",
         "Power Supply",
@@ -883,7 +873,7 @@
         "Cory Hinesley"
       ],
       "description": "Office with the desk, computer and filing cabinets",
-      "photo": null,
+      "photo": "photos/ManagersOffice.jpg",
       "spoiler": false,
       "spoilerDetail": "FAZR hidden behind filing cabinet. Research board hidden behind the filing cabinet, with “BLAIR'S SECRET STASH KEEP OUT” in red tape lettering across the top.",
       "connections": [
@@ -913,7 +903,7 @@
         "Joshuah Jest"
       ],
       "description": "Overlooks a movie theater",
-      "photo": null,
+      "photo": "photos/TheaterUpper.jpg",
       "spoiler": false,
       "connections": [
         "Letter Hallway",
@@ -928,7 +918,7 @@
       "section": "rooms",
       "artists": [],
       "description": "RV bus",
-      "photo": null,
+      "photo": "photos/VERA.jpg",
       "spoiler": false,
       "connections": [
         "Containment Zone"
@@ -943,11 +933,51 @@
         "Haze Labs"
       ],
       "description": "Dark room with chairs in the corner and artwork on the upper walls",
-      "photo": null,
+      "photo": "photos/VictorsStudy.jpg",
       "spoiler": false,
       "connections": [
         "Malachi’s Alley",
         "Mirror Brick Hallway"
+      ]
+    },
+    {
+      "name": "Lockers",
+      "official": false,
+      "level": 1,
+      "section": "other",
+      "artists": [],
+      "description": "Lockers in the Containment Zone",
+      "photo": "photos/Lockers.jpg",
+      "spoiler": false,
+      "connections": [
+        "Containment Zone"
+      ]
+    },
+    {
+      "name": "Lobby Restrooms",
+      "official": false,
+      "level": 1,
+      "section": "other",
+      "artists": [],
+      "description": "Large, multi-stall restrooms",
+      "photo": "photos/LobbyRestrooms.jpg",
+      "spoiler": false,
+      "connections": [
+        "Lobby"
+      ]
+    },
+    {
+      "name": "Tunnel",
+      "official": false,
+      "level": 1,
+      "section": "rooms",
+      "artists": [],
+      "description": "Curved hallway between Round Mirrors and Party Room",
+      "photo": "photos/CurvedHallway.jpg",
+      "spoiler": false,
+      "connections": [
+        "Round Mirrors",
+        "Party Room (Fun Zone)"
       ]
     }
   ]
