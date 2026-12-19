@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-12-18",
   "source": "Atlas9 Data — Rooms + Connections",
-  "count": 59,
+  "count": 61,
   "rooms": [
     {
       "name": "Agent Onboarding",
@@ -90,7 +90,7 @@
       "artists": [],
       "description": "",
       "photo": null,
-      "spoiler": true,
+      "spoiler": false,
       "connections": [
         "Concession Caverns",
         "Sapphire Jazz Club"
@@ -110,7 +110,8 @@
         "Gift Shop",
         "Lobby",
         "Splice Bros Pizza & Pub",
-        "VERA"
+        "VERA",
+        "Lockers"
       ]
     },
     {
@@ -193,7 +194,7 @@
       "connections": [
         "Lobby",
         "Power Supply",
-        "Theater Crawl"
+        "Duct Crawl"
       ]
     },
     {
@@ -264,15 +265,15 @@
       "artists": [],
       "description": "",
       "photo": null,
-      "spoiler": true,
+      "spoiler": false,
       "connections": [
-        "Hypnotizer Room, The",
+        "Hypnotizer Room",
         "Party Room (Fun Zone)",
         "Round Mirrors"
       ]
     },
     {
-      "name": "Hypnotizer Room, The",
+      "name": "Hypnotizer Room",
       "official": true,
       "level": 1,
       "section": "rooms",
@@ -284,7 +285,7 @@
       "spoiler": false,
       "connections": [
         "Hypnotizer Crawl",
-        "Mesmerite, The",
+        "Mesmerite",
         "Sapphire Jazz Club"
       ]
     },
@@ -351,7 +352,7 @@
         "Lobby Concessions",
         "Lobby Restrooms",
         "Lobby Stairs",
-        "MossMan",
+        "Mossman",
         "Sapphire Stroll",
         "Theater"
       ]
@@ -378,19 +379,6 @@
       "section": "other",
       "artists": [],
       "description": "Snack bar with hot dogs, soda/pop, popcorn",
-      "photo": null,
-      "spoiler": false,
-      "connections": [
-        "Lobby"
-      ]
-    },
-    {
-      "name": "Lobby Restrooms",
-      "official": false,
-      "level": 1,
-      "section": "other",
-      "artists": [],
-      "description": "Large, multi-stall restrooms",
       "photo": null,
       "spoiler": false,
       "connections": [
@@ -428,7 +416,7 @@
       ]
     },
     {
-      "name": "Mesmerite, The",
+      "name": "Mesmerite",
       "official": true,
       "level": 1,
       "section": "rooms",
@@ -439,7 +427,7 @@
       "photo": null,
       "spoiler": false,
       "connections": [
-        "Hypnotizer Room, The",
+        "Hypnotizer Room",
         "Round Mirrors"
       ]
     },
@@ -461,7 +449,7 @@
       ]
     },
     {
-      "name": "MossMan",
+      "name": "Mossman",
       "official": true,
       "level": 1,
       "section": "rooms",
@@ -494,7 +482,8 @@
       "spoilerDetail": "Secret crawl under the table.",
       "connections": [
         "Concession Caverns",
-        "Sapphire Jazz Club"
+        "Sapphire Jazz Club",
+        "Tunnel"
       ],
       "spoilerConnections": [
         "Hypnotizer Crawl"
@@ -508,7 +497,7 @@
       "artists": [],
       "description": "Photo booth",
       "photo": null,
-      "spoiler": true,
+      "spoiler": false,
       "spoilerDetail": "passage through the back of the booth leads to the Headshot Remixer; a FAZR is hidden inside",
       "connections": [
         "Lobby Arcade"
@@ -528,9 +517,9 @@
       "spoiler": false,
       "connections": [
         "FACADE Field Lab",
-        "MossMan",
+        "Mossman",
         "Scavengers",
-        "Theater Crawl"
+        "Duct Crawl"
       ]
     },
     {
@@ -564,7 +553,7 @@
       "spoiler": false,
       "connections": [
         "Concession Caverns",
-        "MossMan",
+        "Mossman",
         "Scavengers"
       ]
     },
@@ -579,7 +568,8 @@
       "spoiler": false,
       "connections": [
         "Hypnotizer Crawl",
-        "Mesmerite, The"
+        "Mesmerite",
+        "Tunnel"
       ]
     },
     {
@@ -596,9 +586,9 @@
       "connections": [
         "Atlas9 Storage",
         "Concession Crawl",
-        "Hypnotizer Room, The",
+        "Hypnotizer Room",
         "Jazz Club Stairs",
-        "MossMan",
+        "Mossman",
         "Party Room (Fun Zone)",
         "Sapphire Stroll"
       ]
@@ -635,7 +625,7 @@
         "Atlas9 Storage",
         "Employee Break Room",
         "Lobby",
-        "MossMan",
+        "Mossman",
         "Sapphire Jazz Club"
       ]
     },
@@ -853,12 +843,12 @@
       "spoiler": false,
       "connections": [
         "Lobby",
-        "Theater Crawl",
+        "Duct Crawl",
         "Theater Stairs"
       ]
     },
     {
-      "name": "Theater Crawl",
+      "name": "Duct Crawl",
       "official": false,
       "level": 1,
       "section": "other",
@@ -867,7 +857,7 @@
       ],
       "description": "",
       "photo": null,
-      "spoiler": true,
+      "spoiler": false,
       "connections": [
         "FACADE Field Lab",
         "Power Supply",
@@ -948,6 +938,46 @@
       "connections": [
         "Malachi’s Alley",
         "Mirror Brick Hallway"
+      ]
+    },
+    {
+      "name": "Lockers",
+      "official": false,
+      "level": 1,
+      "section": "other",
+      "artists": [],
+      "description": "Lockers in the Containment Zone",
+      "photo": "photos/Lockers.jpg",
+      "spoiler": false,
+      "connections": [
+        "Containment Zone"
+      ]
+    },
+    {
+      "name": "Lobby Restrooms",
+      "official": false,
+      "level": 1,
+      "section": "other",
+      "artists": [],
+      "description": "Large, multi-stall restrooms",
+      "photo": "photos/LobbyRestrooms.jpg",
+      "spoiler": false,
+      "connections": [
+        "Lobby"
+      ]
+    },
+    {
+      "name": "Tunnel",
+      "official": false,
+      "level": 1,
+      "section": "rooms",
+      "artists": [],
+      "description": "Curved hallway between Round Mirrors and Party Room",
+      "photo": "photos/CurvedHallway.jpg",
+      "spoiler": false,
+      "connections": [
+        "Round Mirrors",
+        "Party Room (Fun Zone)"
       ]
     }
   ]

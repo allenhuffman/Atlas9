@@ -7,6 +7,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Dates are the day each version went live. Versions before 1.2.0 are not in the
 app's in-app release notes; 1.1.1 is included from the launch record.
 
+## [1.4.38] - 2026-12-18
+
+- When both ways are the same length, routes now prefer regular rooms over crawls.
+
+## [1.4.37] - 2026-12-18
+
+- Room listings updated.
+
+## [1.4.36] - 2026-12-18
+
+- Room listings updated.
+
 ## [1.4.35] - 2026-12-07
 
 - Install now has a strip under the header — "Add app to home screen" with a dismiss — so it is visible on arrival, not just in the footer and About.

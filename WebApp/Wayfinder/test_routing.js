@@ -38,24 +38,30 @@ const pickableSpoiler = pickableList(true, false).map(r => r.name);
 const pickableCrawls = pickableList(false, true).map(r => r.name);
 const pickableSpoilerCrawls = pickableList(true, true).map(r => r.name);
 console.log('pickable rooms:', pickable.length, '(spoilers on:', pickableSpoiler.length + ', crawls on:', pickableCrawls.length + ', both:', pickableSpoilerCrawls.length + ')');
-check(pickable.length === 50, 'expected 50 pickable rooms, got ' + pickable.length);
-check(pickableSpoiler.length === 51, 'expected 51 pickable rooms with spoilers on, got ' + pickableSpoiler.length);
-check(pickableCrawls.length === 53, 'expected 53 pickable rooms with crawls on, got ' + pickableCrawls.length);
-check(pickableSpoilerCrawls.length === 54, 'expected 54 pickable rooms with spoilers + crawls on, got ' + pickableSpoilerCrawls.length);
+check(pickable.length === 52, 'expected 52 pickable rooms, got ' + pickable.length);
+check(pickableSpoiler.length === 53, 'expected 53 pickable rooms with spoilers on, got ' + pickableSpoiler.length);
+check(pickableCrawls.length === 55, 'expected 55 pickable rooms with crawls on, got ' + pickableCrawls.length);
+check(pickableSpoilerCrawls.length === 56, 'expected 56 pickable rooms with spoilers + crawls on, got ' + pickableSpoilerCrawls.length);
 // v1.4.13: Letter Hallway (Allen — between StarBot and Theater
 // Upper; was on the map and in his photo list, but in neither the
 // Dossier nor the sheet). Public Floor 2 room, two-way edges.
 check(html.includes('"Letter Hallway"'), 'Letter Hallway must be in the built data (v1.4.13)');
 // v1.4.14: Hypnotizer Room connects to Sapphire Jazz Club (Allen —
  // he walked it; it was missing from the sheet). Public, both ways.
-check(findRoute('Hypnotizer Room, The', 'Sapphire Jazz Club', false, false, false).length === 2, 'Hypnotizer to Jazz Club must be 1 stop (v1.4.14)');
+check(findRoute('Hypnotizer Room', 'Sapphire Jazz Club', false, false, false).length === 2, 'Hypnotizer to Jazz Club must be 1 stop (v1.4.14)');
 check(!pickable.includes('Headshot Remixer'), 'Headshot Remixer must not be pickable with spoilers off');
 check(pickableSpoiler.includes('Headshot Remixer'), 'Headshot Remixer must be pickable with spoilers on');
 check(!pickable.some(n => CRAWLS.includes(n)), 'crawls must not be pickable with crawls off');
 check(CRAWLS.every(n => pickableCrawls.includes(n)), 'all 3 crawls must be pickable with crawls on');
 // Crawl rows read "Crawl" in the pickers and on route steps.
-check(roomMeta(ROOMS.find(r => r.name === 'Theater Crawl')) === 'Crawl', 'Theater Crawl meta must read Crawl');
+check(roomMeta(ROOMS.find(r => r.name === 'Duct Crawl')) === 'Crawl', 'Duct Crawl meta must read Crawl');
 check(roomMeta(ROOMS.find(r => r.name === 'Lobby')) === 'Floor 1', 'Lobby meta must read Floor 1');
+// v1.4.36: Tunnel (curved hallway) and Lockers added (Allen, 2026-12-18).
+check(JSON.stringify(findRoute('Round Mirrors', 'Party Room (Fun Zone)', false, false, false)) === JSON.stringify(['Round Mirrors', 'Tunnel', 'Party Room (Fun Zone)']), 'Round Mirrors -> Party Room must go through Tunnel');
+check(pickable.includes('Tunnel') && pickable.includes('Lockers'), 'Tunnel and Lockers must be pickable');
+check(JSON.stringify(findRoute('Containment Zone', 'Lockers', false, false, false)) === JSON.stringify(['Containment Zone', 'Lockers']), 'Containment Zone -> Lockers must be 1 stop');
+// v1.4.38: equal-length routes prefer regular rooms over crawls.
+check(JSON.stringify(findRoute('Round Mirrors', 'Party Room (Fun Zone)', false, false, true)) === JSON.stringify(['Round Mirrors', 'Tunnel', 'Party Room (Fun Zone)']), 'Round Mirrors -> Party Room must prefer Tunnel over Hypnotizer Crawl with crawls on');
 check(floorLabel(0) === 'Floor 1 & 2', 'level 0 must read Floor 1 & 2');
 
 const nearestTargets = (spoilersOn) => [
@@ -102,8 +108,8 @@ check(JSON.stringify(findRoute('Party Room (Fun Zone)', 'Hypnotizer Crawl', fals
 const prToHypOff = findRoute('Party Room (Fun Zone)', 'Hypnotizer Crawl', false, false, true);
 check(prToHypOff !== null && prToHypOff.length > 2, 'Party Room -> Hypnotizer Crawl with spoilers off must go the long public way, not the direct hidden door: ' + prToHypOff);
 check(JSON.stringify(findRoute('Round Mirrors', 'Hypnotizer Crawl', false, false, true)) === JSON.stringify(['Round Mirrors', 'Hypnotizer Crawl']), 'Round Mirrors -> Hypnotizer Crawl must be 1 stop with crawls on (public edge)');
-check(JSON.stringify(findRoute('Theater', 'Theater Crawl', false, false, true)) === JSON.stringify(['Theater', 'Theater Crawl']), 'Theater -> Theater Crawl must be 1 stop with crawls on');
-check(findRoute('Theater', 'Theater Crawl', false, false, false) === null, 'Theater -> Theater Crawl must be unreachable with crawls off');
+check(JSON.stringify(findRoute('Theater', 'Duct Crawl', false, false, true)) === JSON.stringify(['Theater', 'Duct Crawl']), 'Theater -> Duct Crawl must be 1 stop with crawls on');
+check(findRoute('Theater', 'Duct Crawl', false, false, false) === null, 'Theater -> Duct Crawl must be unreachable with crawls off');
 // Headshot Remixer: unreachable as a destination with spoilers off from
 // every pickable room; a direct hidden-door route with spoilers on.
 for (const from of pickable) {
@@ -161,12 +167,12 @@ check(JSON.stringify(FAZR_TYPES) === JSON.stringify(['FAZR', 'Movie Poster', 'Co
 check(FAZR_POINTS.length === 49, 'expected 49 FAZR points embedded, got ' + FAZR_POINTS.length);
 check(FAZR_POINTS.filter(p => p.spoiler).length === 3, 'expected 3 spoiler FAZR points, got ' + FAZR_POINTS.filter(p => p.spoiler).length);
 const sorted = (a) => JSON.stringify(a.slice().sort());
-check(sorted(fazrRooms('FAZR', false)) === sorted(['Lobby Arcade', 'Crystal Caverns', 'FACADE Field Lab', 'Grayscale Swords', 'Mesmerite, The', 'Power Supply', 'Projection Room', 'Prototyzer', 'Sapphire Jazz Club', 'Scavengers/Battle Drums', 'Scavengers/TV Den', 'StarBot', 'Theater', 'Victor\u2019s Study']), 'public FAZR rooms wrong: ' + fazrRooms('FAZR', false));
-check(sorted(fazrRooms('FAZR', true)) === sorted(['Lobby Arcade', 'Crystal Caverns', 'FACADE Field Lab', 'Grayscale Swords', 'Headshot Remixer', 'Mesmerite, The', 'PhotoBooth (Left)', 'Power Supply', 'Projection Room', 'Prototyzer', 'Sapphire Jazz Club', 'Scavengers/Battle Drums', 'Scavengers/TV Den', 'StarBot', 'Theater', 'Theater Manager\u2019s Office', 'Victor\u2019s Study']), 'spoiler-on FAZR rooms wrong: ' + fazrRooms('FAZR', true));
-check(sorted(fazrRooms('Movie Poster', false)) === sorted(['MossMan', 'Sapphire Jazz Club Balcony', 'Scavengers/TV Den', 'StarBot']), 'Movie Poster rooms wrong');
+check(sorted(fazrRooms('FAZR', false)) === sorted(['Lobby Arcade', 'Crystal Caverns', 'FACADE Field Lab', 'Grayscale Swords', 'Mesmerite', 'Power Supply', 'Projection Room', 'Prototyzer', 'Sapphire Jazz Club', 'Scavengers/Battle Drums', 'Scavengers/TV Den', 'StarBot', 'Theater', 'Victor\u2019s Study']), 'public FAZR rooms wrong: ' + fazrRooms('FAZR', false));
+check(sorted(fazrRooms('FAZR', true)) === sorted(['Lobby Arcade', 'Crystal Caverns', 'FACADE Field Lab', 'Grayscale Swords', 'Headshot Remixer', 'Mesmerite', 'PhotoBooth (Left)', 'Power Supply', 'Projection Room', 'Prototyzer', 'Sapphire Jazz Club', 'Scavengers/Battle Drums', 'Scavengers/TV Den', 'StarBot', 'Theater', 'Theater Manager\u2019s Office', 'Victor\u2019s Study']), 'spoiler-on FAZR rooms wrong: ' + fazrRooms('FAZR', true));
+check(sorted(fazrRooms('Movie Poster', false)) === sorted(['Mossman', 'Sapphire Jazz Club Balcony', 'Scavengers/TV Den', 'StarBot']), 'Movie Poster rooms wrong');
 check(sorted(fazrRooms('Computer', false)) === sorted(['Film Storage', 'Power Supply', 'Projection Room', 'Prototyzer', 'Theater Manager\u2019s Office']), 'Computer rooms wrong');
 check(sorted(fazrRooms('INTERFAZE', false)) === sorted(['FACADE Field Lab', 'Sapphire Jazz Club', 'Scavengers/Battle Drums', 'StarBot', 'Theater Manager\u2019s Office', 'VERA']), 'INTERFAZE rooms wrong');
-check(sorted(fazrRooms('FAZR-Portal', false)) === sorted(['Employee Break Room', 'Lobby', 'MossMan', 'Sapphire Jazz Club', 'Sapphire Jazz Club Balcony', 'Scavengers', 'Scavengers/School Desks']), 'FAZR-Portal rooms wrong');
+check(sorted(fazrRooms('FAZR-Portal', false)) === sorted(['Employee Break Room', 'Lobby', 'Mossman', 'Sapphire Jazz Club', 'Sapphire Jazz Club Balcony', 'Scavengers', 'Scavengers/School Desks']), 'FAZR-Portal rooms wrong');
 check(sorted(fazrRooms('Field Station', false)) === sorted(['FACADE Field Lab', 'Lobby']), 'Field Station rooms wrong');
 check(sorted(fazrRooms('Field Station', true)) === sorted(['FACADE Field Lab', 'Lobby']), 'Field Station rooms wrong with spoilers on');
 check(fazrRooms('ANY', false).length === 23, 'public FAZR-any rooms should be 23, got ' + fazrRooms('ANY', false).length);
