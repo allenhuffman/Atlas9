@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-12-18",
   "source": "Atlas9 Data — FAZR",
   "count": 49,
   "fazr": [
@@ -7,7 +7,7 @@
       "room": "Projection Room",
       "type": "Computer",
       "spoiler": false,
-      "description": "computer on desk",
+      "description": "Computer on desk",
       "count": 1,
       "photo": "photos/ProjectionRoom-computer-fazr.jpg"
     },
@@ -15,7 +15,7 @@
       "room": "Film Storage",
       "type": "Computer",
       "spoiler": false,
-      "description": "computer on desk",
+      "description": "Computer on desk",
       "count": 1,
       "photo": "photos/FilmStorage-computer-fazr.jpg"
     },
@@ -23,7 +23,7 @@
       "room": "Power Supply",
       "type": "Computer",
       "spoiler": false,
-      "description": "computer on desk",
+      "description": "Computer on desk",
       "count": 3,
       "photo": "photos/PowerSupply-computer-fazr.jpg"
     },
@@ -31,7 +31,7 @@
       "room": "Prototyzer",
       "type": "Computer",
       "spoiler": false,
-      "description": "computer on desk",
+      "description": "Computer on desk",
       "count": 1,
       "photo": "photos/Prototyzer-computer-fazr.jpg"
     },
@@ -39,7 +39,7 @@
       "room": "Theater Manager’s Office",
       "type": "Computer",
       "spoiler": false,
-      "description": "computer on desk",
+      "description": "Computer on desk",
       "count": 1,
       "photo": "photos/TheaterManagersOffice-computer-fazr.jpg"
     },
@@ -47,7 +47,7 @@
       "room": "Lobby Arcade",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on VERA Runner arcade game",
+      "description": "On VERA Runner arcade game",
       "count": 1,
       "photo": "photos/VERARunner-fazr.jpg"
     },
@@ -55,7 +55,7 @@
       "room": "Theater",
       "type": "FAZR",
       "spoiler": false,
-      "description": "joystick cup",
+      "description": "Joystick cup",
       "count": 1,
       "photo": "photos/Theater-joystickcup-fazr.jpg"
     },
@@ -63,7 +63,7 @@
       "room": "Theater",
       "type": "FAZR",
       "spoiler": false,
-      "description": "four button cup",
+      "description": "Four button cup",
       "count": 1,
       "photo": "photos/Theater-fourbuttoncup-fazr.jpg"
     },
@@ -71,7 +71,7 @@
       "room": "Theater",
       "type": "FAZR",
       "spoiler": false,
-      "description": "paddle cups",
+      "description": "Paddle cups",
       "count": 2,
       "photo": "photos/Theater-paddlecups-fazr.jpg"
     },
@@ -79,7 +79,7 @@
       "room": "Projection Room",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the Holomax",
+      "description": "On the Holomax",
       "count": 1,
       "photo": "photos/ProjectionRoom-holomax-fazr.jpg"
     },
@@ -87,7 +87,7 @@
       "room": "Projection Room",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the Scene Selector",
+      "description": "On the Scene Selector",
       "count": 1,
       "photo": "photos/ProjectionRoom-sceneselector-fazr.jpg"
     },
@@ -95,7 +95,7 @@
       "room": "Scavengers/Battle Drums",
       "type": "FAZR",
       "spoiler": false,
-      "description": "by drums",
+      "description": "By drums",
       "count": 3,
       "photo": "photos/BattleDrums-fazr.jpg"
     },
@@ -111,7 +111,7 @@
       "room": "Grayscale Swords",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on table",
+      "description": "On table",
       "count": 1,
       "photo": "photos/GrayscaleSwords-fazr.jpg"
     },
@@ -119,7 +119,7 @@
       "room": "Headshot Remixer",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on wall",
+      "description": "On wall",
       "count": 1,
       "photo": "photos/HeadshotRemixer-fazr.jpg"
     },
@@ -127,7 +127,7 @@
       "room": "Sapphire Jazz Club",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on microphone stand",
+      "description": "On microphone stand",
       "count": 1,
       "photo": "photos/JazzClub-micstand-fazr.jpg"
     },
@@ -135,15 +135,15 @@
       "room": "Sapphire Jazz Club",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on seats around The Spire",
+      "description": "On seats around The Spire",
       "count": 7,
       "photo": "photos/SpireSeat-fazr.jpg"
     },
     {
-      "room": "Mesmerite, The",
+      "room": "Mesmerite",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on wall",
+      "description": "On wall",
       "count": 1,
       "photo": "photos/Mesmerite-fazr-v2.jpg"
     },
@@ -151,7 +151,7 @@
       "room": "PhotoBooth (Left)",
       "type": "FAZR",
       "spoiler": true,
-      "description": "inside the booth",
+      "description": "Inside the booth",
       "count": 1,
       "photo": "photos/PhotoBooth-fazr.jpg"
     },
@@ -159,7 +159,7 @@
       "room": "Power Supply",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the Power Supply",
+      "description": "On the Power Supply",
       "count": 1,
       "photo": "photos/PowerSupply-fazr.jpg"
     },
@@ -167,7 +167,7 @@
       "room": "Prototyzer",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the Prototyzer",
+      "description": "On the Prototyzer",
       "count": 1,
       "photo": "photos/Prototyzer-fazr.jpg"
     },
@@ -175,7 +175,7 @@
       "room": "Prototyzer",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the Sample Analyzer",
+      "description": "On the Sample Analyzer",
       "count": 1,
       "photo": "photos/Prototyzer-sampleanalyzer-fazr.jpg"
     },
@@ -183,7 +183,7 @@
       "room": "StarBot",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on LITE (Linguistic Information Translation Engine)",
+      "description": "On LITE (Linguistic Information Translation Engine)",
       "count": 4,
       "photo": "photos/StarBot-lite-fazr.jpg"
     },
@@ -191,7 +191,7 @@
       "room": "Theater Manager’s Office",
       "type": "FAZR",
       "spoiler": true,
-      "description": "hidden behind filing cabinet",
+      "description": "Hidden behind filing cabinet",
       "count": 1,
       "photo": "photos/TheaterManagersOffice-hidden-fazr.jpg"
     },
@@ -199,7 +199,7 @@
       "room": "Victor’s Study",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the wall",
+      "description": "On the wall",
       "count": 1,
       "photo": "photos/VictorsStudy-fazr.jpg"
     },
@@ -207,7 +207,7 @@
       "room": "Scavengers/TV Den",
       "type": "FAZR",
       "spoiler": true,
-      "description": "hidden in the beaver dam behind a painting",
+      "description": "Hidden in the beaver dam behind a painting",
       "count": 1,
       "photo": "photos/TVDen-keyofcolor-fazr.jpg"
     },
@@ -215,7 +215,7 @@
       "room": "Scavengers/TV Den",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the V.H.S. (Visual Harp System)",
+      "description": "On the V.H.S. (Visual Harp System)",
       "count": 1,
       "photo": "photos/TVDen-vhs-fazr.jpg"
     },
@@ -223,9 +223,9 @@
       "room": "Crystal Caverns",
       "type": "FAZR",
       "spoiler": false,
-      "description": "on the wall",
+      "description": "On the wall",
       "count": 1,
-      "photo": "photos/CrystalCave-fazr.jpg"
+      "photo": "photos/CrystalCaverns-fazr.jpg"
     },
     {
       "room": "Lobby",
@@ -268,12 +268,12 @@
       "photo": "photos/Portal5-fazr.jpg"
     },
     {
-      "room": "MossMan",
+      "room": "Mossman",
       "type": "FAZR-Portal",
       "spoiler": false,
       "description": "Portal 6 — jungle",
       "count": 1,
-      "photo": "photos/MossMan-portal6-fazr.jpg"
+      "photo": "photos/Mossman-portal6-fazr.jpg"
     },
     {
       "room": "Sapphire Jazz Club Balcony",
@@ -303,7 +303,7 @@
       "room": "FACADE Field Lab",
       "type": "Field Station",
       "spoiler": false,
-      "description": "with microphone",
+      "description": "With microphone",
       "count": 1,
       "photo": "photos/FACADEFieldLab-fieldstation.jpg"
     },
@@ -311,7 +311,7 @@
       "room": "Lobby",
       "type": "Field Station",
       "spoiler": false,
-      "description": "with camera",
+      "description": "With camera",
       "count": 4,
       "photo": "photos/Lobby-fieldstation.jpg"
     },
@@ -319,7 +319,7 @@
       "room": "StarBot",
       "type": "INTERFAZE",
       "spoiler": false,
-      "description": "on the wall",
+      "description": "On the wall",
       "count": 1,
       "photo": "photos/StarBot-interfaze.jpg"
     },
@@ -327,7 +327,7 @@
       "room": "Theater Manager’s Office",
       "type": "INTERFAZE",
       "spoiler": false,
-      "description": "on the wall",
+      "description": "On the wall",
       "count": 1,
       "photo": "photos/Office-interfaze.jpg"
     },
@@ -335,7 +335,7 @@
       "room": "VERA",
       "type": "INTERFAZE",
       "spoiler": false,
-      "description": "on the wall",
+      "description": "On the wall",
       "count": 1,
       "photo": "photos/VERA-interfaze.jpg"
     },
@@ -343,7 +343,7 @@
       "room": "FACADE Field Lab",
       "type": "INTERFAZE",
       "spoiler": false,
-      "description": "on the wall",
+      "description": "On the wall",
       "count": 1,
       "photo": "photos/FACADEFieldLab-interfaze.jpg"
     },
@@ -351,7 +351,7 @@
       "room": "Sapphire Jazz Club",
       "type": "INTERFAZE",
       "spoiler": false,
-      "description": "next to auditorium 4 entrance",
+      "description": "Next to auditorium 4 entrance",
       "count": 1,
       "photo": "photos/JazzClub-interfaze.jpg"
     },
@@ -359,7 +359,7 @@
       "room": "Scavengers/Battle Drums",
       "type": "INTERFAZE",
       "spoiler": false,
-      "description": "on the wall",
+      "description": "On the wall",
       "count": 1,
       "photo": "photos/BattleDrums-interfaze.jpg"
     },
@@ -372,12 +372,12 @@
       "photo": "photos/JazzClub-poster-fazr.jpg"
     },
     {
-      "room": "MossMan",
+      "room": "Mossman",
       "type": "Movie Poster",
       "spoiler": false,
       "description": "Mossman poster",
       "count": 1,
-      "photo": "photos/MossMan-poster-fazr.jpg"
+      "photo": "photos/Mossman-poster-fazr.jpg"
     },
     {
       "room": "Scavengers/TV Den",

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-22",
+  "generated": "2026-12-18",
   "source": "Atlas9 Data — Telephones",
   "count": 11,
   "telephones": [
     {
       "name": "FACADE Field Lab",
       "level": 1,
-      "description": "red wall phone by coffee maker, no dial pad",
+      "description": "Red wall phone by coffee maker, no dial pad",
       "number": "710-009",
       "confirmed": true,
       "photo": "photos/FACADEFieldLab-phone.jpg"
@@ -14,7 +14,7 @@
     {
       "name": "Containment Zone",
       "level": 1,
-      "description": "payphone near the gift shop",
+      "description": "Payphone near the gift shop",
       "number": "314-101",
       "confirmed": true,
       "photo": "photos/ContainmentZone-phone.jpg"
@@ -22,7 +22,7 @@
     {
       "name": "Theater Manager’s Office",
       "level": 1,
-      "description": "black desk phone on back wall desk",
+      "description": "Black desk phone on back wall desk",
       "number": "314-112",
       "confirmed": true,
       "photo": "photos/ManagersOffice-phone.jpg"
@@ -30,7 +30,7 @@
     {
       "name": "Prototyzer",
       "level": 1,
-      "description": "transparent slim desk phone",
+      "description": "Transparent slim desk phone",
       "number": null,
       "confirmed": false,
       "photo": "photos/Prototyzer-phone.jpg"
@@ -38,7 +38,7 @@
     {
       "name": "Scavengers/TV Den",
       "level": 1,
-      "description": "red desk phone",
+      "description": "Red desk phone",
       "number": "55-1955",
       "confirmed": false,
       "photo": "photos/ScavengersDen-phone.jpg"
@@ -46,7 +46,7 @@
     {
       "name": "Splice Bros Pizza & Pub",
       "level": 1,
-      "description": "light blue wall phone near the restroom",
+      "description": "Light blue wall phone near the restroom",
       "number": "314-276",
       "confirmed": false,
       "photo": "photos/SpliceBrosPizza-phone.jpg"
@@ -54,7 +54,7 @@
     {
       "name": "VERA",
       "level": 1,
-      "description": "beige wall phone",
+      "description": "Beige wall phone",
       "number": "55-009",
       "confirmed": false,
       "photo": "photos/VERA-phone.jpg"
@@ -62,7 +62,7 @@
     {
       "name": "Film Storage",
       "level": 2,
-      "description": "beige desk phone",
+      "description": "Beige desk phone",
       "number": "314-209",
       "confirmed": true,
       "photo": "photos/FilmStorage-phone.jpg"
@@ -70,7 +70,7 @@
     {
       "name": "Power Supply",
       "level": 2,
-      "description": "red slim desk phone",
+      "description": "Red slim desk phone",
       "number": null,
       "confirmed": false,
       "photo": "photos/PowerSupply-phone.jpg"
@@ -78,7 +78,7 @@
     {
       "name": "Projection Room",
       "level": 2,
-      "description": "beige desk phone",
+      "description": "Beige desk phone",
       "number": "314-212",
       "confirmed": true,
       "photo": "photos/ProjectionRoom-phone.jpg"
@@ -86,7 +86,7 @@
     {
       "name": "Speakereasy",
       "level": 2,
-      "description": "black rotary wall phone (currently broken)",
+      "description": "Black rotary wall phone (currently broken)",
       "number": "55-1943",
       "confirmed": false,
       "photo": "photos/Speakereasy-phone.jpg"

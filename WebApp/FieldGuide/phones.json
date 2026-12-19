@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-22",
+  "generated": "2026-12-18",
   "source": "Atlas9 Data — Number Locations",
   "count": 55,
   "phones": [
@@ -440,7 +440,7 @@
     {
       "number": "314-101",
       "confirmed": true,
-      "description": "Payphone # (level 1)",
+      "description": "Payphone # (floor 1)",
       "foundIn": "Scavengers/TV Den",
       "foundOn": "note in drawer",
       "foundNotes": "\"Roys prank call list\"",
@@ -450,7 +450,7 @@
     {
       "number": "314-101",
       "confirmed": true,
-      "description": "Payphone # (level 1)",
+      "description": "Payphone # (floor 1)",
       "foundIn": "VERA",
       "foundOn": "note by phone",
       "foundNotes": "\"Payphone\"",
@@ -460,7 +460,7 @@
     {
       "number": "314-112",
       "confirmed": true,
-      "description": "Manager's Office desk phone # (level 1)",
+      "description": "Manager's Office desk phone # (floor 1)",
       "foundIn": "Scavengers/TV Den",
       "foundOn": "note in drawer",
       "foundNotes": "\"Roys prank call list\"",
@@ -470,7 +470,7 @@
     {
       "number": "314-112",
       "confirmed": true,
-      "description": "Manager's Office desk phone # (level 1)",
+      "description": "Manager's Office desk phone # (floor 1)",
       "foundIn": "VERA",
       "foundOn": "note by phone",
       "foundNotes": "\"Mngrs Office\"",
@@ -480,7 +480,7 @@
     {
       "number": "314-112",
       "confirmed": true,
-      "description": "Manager's Office desk phone # (level 1)",
+      "description": "Manager's Office desk phone # (floor 1)",
       "foundIn": "Theater Manager’s Office",
       "foundOn": "voicemail",
       "foundNotes": "(VM 8000 reads out this number)",
@@ -500,7 +500,7 @@
     {
       "number": "314-212",
       "confirmed": true,
-      "description": "Projection Room desk phone # (level 2)",
+      "description": "Projection Room desk phone # (floor 2)",
       "foundIn": "VERA",
       "foundOn": "note by phone",
       "foundNotes": "\"HOLOMAX\"",
