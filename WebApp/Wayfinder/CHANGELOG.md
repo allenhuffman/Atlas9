@@ -7,6 +7,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Dates are the day each version went live. Versions before 1.2.0 are not in the
 app's in-app release notes; 1.1.1 is included from the launch record.
 
+## [1.4.39] - 2026-12-28
+
+- FAZR listings updated.
+
 ## [1.4.38] - 2026-12-18
 
 - When both ways are the same length, routes now prefer regular rooms over crawls.

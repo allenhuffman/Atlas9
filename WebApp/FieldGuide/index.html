@@ -228,9 +228,9 @@
 <div id="count"></div>
 <div id="list"></div>
 <div id="sheetWrap"><div id="sheet"></div></div>
-<footer>Data as of Dec 18, 2026. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
+<footer>Data as of Dec 28, 2026. <button id="aboutBtn">About this app</button> · <button id="installBtn">Install on Home Screen</button></footer>
 <script>
-const APP_VERSION = '1.17.41';
+const APP_VERSION = '1.17.42';
 /* Physical keyboard: desktop browsers have a fine pointer (mouse/trackpad);
    phones and tablets have a coarse pointer (touch) and no keyboard. The hunt
    input stays readonly on touch devices so the on-screen keyboard never pops
@@ -459,6 +459,7 @@ const WELCOME_KEY = 'a9-welcomed';
    in the header opens this list, newest first. Notes stay terse and never
    name anything hidden — no hidden FAZR, hidden door, or hidden room. */
 const WHATS_NEW = {
+  '1.17.42': ['Telephone and number listings updated.', 'Added a FAZR point and photo.'],
   '1.17.41': ['Fixed a telephone photo.'],
   '1.17.40': ['Room photos added.'],
   '1.17.39': ['Room listings updated.'],
@@ -503,7 +504,7 @@ const WHATS_NEW = {
   '1.17.0': ['Researcher and Dossier share the same category lists; Researcher shows only what you found.'],
   '1.16.0': ['Researcher reworked as Log a Find.', 'Room descriptions split into a public description and a spoiler-only detail.']
 };
-const RELEASE_VERSIONS = ['1.17.41', '1.17.40', '1.17.39', '1.17.38', '1.17.37', '1.17.36', '1.17.35', '1.17.34', '1.17.33', '1.17.32', '1.17.31', '1.17.30', '1.17.29', '1.17.28', '1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
+const RELEASE_VERSIONS = ['1.17.42', '1.17.41', '1.17.40', '1.17.39', '1.17.38', '1.17.37', '1.17.36', '1.17.35', '1.17.34', '1.17.33', '1.17.32', '1.17.31', '1.17.30', '1.17.29', '1.17.28', '1.17.27', '1.17.26', '1.17.25', '1.17.24', '1.17.23', '1.17.22', '1.17.21', '1.17.16', '1.17.15', '1.17.14', '1.17.13', '1.17.12', '1.17.11', '1.17.10', '1.17.9', '1.17.8', '1.17.7', '1.17.6', '1.17.5', '1.17.4', '1.17.3', '1.17.2', '1.17.1', '1.17.0', '1.16.0'];
 function releaseNotesHTML() {
   let html = '';
   for (const v of RELEASE_VERSIONS) {

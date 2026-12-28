@@ -8,6 +8,11 @@ Dates are the day each version went live. Versions before 1.9.3 predate this
 repository — the app's earlier history lives in the V0 prototype snapshot
 (`FieldGuide-V0/`, version 1.8.18).
 
+## [1.17.42] - 2026-12-28
+
+- Telephone and number listings updated.
+- Added a FAZR point and photo.
+
 ## [1.17.41] - 2026-12-18
 
 - Fixed a telephone photo.

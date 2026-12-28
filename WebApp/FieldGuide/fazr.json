@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-28",
   "source": "Atlas9 Data — FAZR",
-  "count": 49,
+  "count": 50,
   "fazr": [
     {
       "room": "Projection Room",
@@ -394,6 +394,14 @@
       "description": "Starbot poster",
       "count": 1,
       "photo": "photos/StarBot-poster-fazr.jpg"
+    },
+    {
+      "room": "VERA",
+      "type": "FAZR",
+      "spoiler": false,
+      "description": "VERA Documents",
+      "count": 1,
+      "photo": "photos/VERA-fazr.jpg"
     }
   ]
 }
