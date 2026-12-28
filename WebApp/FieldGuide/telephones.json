@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-28",
   "source": "Atlas9 Data — Telephones",
   "count": 11,
   "telephones": [
@@ -31,16 +31,16 @@
       "name": "Prototyzer",
       "level": 1,
       "description": "Transparent slim desk phone",
-      "number": null,
-      "confirmed": false,
+      "number": "314-117",
+      "confirmed": true,
       "photo": "photos/Prototyzer-phone.jpg"
     },
     {
       "name": "Scavengers/TV Den",
       "level": 1,
       "description": "Red desk phone",
-      "number": "55-1955",
-      "confirmed": false,
+      "number": "55-1995",
+      "confirmed": true,
       "photo": "photos/ScavengersDen-phone.jpg"
     },
     {
@@ -48,15 +48,15 @@
       "level": 1,
       "description": "Light blue wall phone near the restroom",
       "number": "314-276",
-      "confirmed": false,
+      "confirmed": true,
       "photo": "photos/SpliceBrosPizza-phone.jpg"
     },
     {
       "name": "VERA",
       "level": 1,
       "description": "Beige wall phone",
-      "number": "55-009",
-      "confirmed": false,
+      "number": "710-092",
+      "confirmed": true,
       "photo": "photos/VERA-phone.jpg"
     },
     {
@@ -71,8 +71,8 @@
       "name": "Power Supply",
       "level": 2,
       "description": "Red slim desk phone",
-      "number": null,
-      "confirmed": false,
+      "number": "314-119",
+      "confirmed": true,
       "photo": "photos/PowerSupply-phone.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "level": 2,
       "description": "Black rotary wall phone (currently broken)",
       "number": "55-1943",
-      "confirmed": false,
+      "confirmed": true,
       "photo": "photos/Speakereasy-phone.jpg"
     }
   ]
